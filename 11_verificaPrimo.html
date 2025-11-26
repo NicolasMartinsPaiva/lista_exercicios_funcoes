@@ -5,11 +5,24 @@
     */
 
     //ENTRADA
-
+    let num = Number(prompt("Informe um número: "));
+    while (isNaN(num)) {
+        num = Number(prompt("Informe um número válido: "));
+    }
 
     //PROCESSAMENTO
-
+    function primoOuNao(num) {
+        for (let i = 2; i <= num; i++)
+        if (num % i == 0) {
+            return("Seu número é primo!");
+        }
+        else {
+            return("Ele é não é primo!");
+        }
+    }
+    let resultado = primoOuNao(num);
 
     //SAÍDA
+    alert(resultado);
 
 </script>
