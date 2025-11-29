@@ -5,12 +5,17 @@
     C = (F - 32) * 5 / 9
     */
 
-    //ENTRADA
+    // ENTRADA
+    let fahrenheit = Number(prompt("Insira uma temperatura em graus Fahrenheit:"));
+    let tempCelsius = 0;
 
+    // PROCESSAMENTO
+    function fahrenheitParaCelsius(grausF) {
+        tempCelsius = (grausF - 32) * 5 / 9;
+    }
 
-    //PROCESSAMENTO
-
-
-    //SAÍDA
+    // SAÍDA
+    fahrenheitParaCelsius(fahrenheit);
+    alert(`${fahrenheit}° Fahrenheit são ${tempCelsius}° Celsius.`);
 
 </script>

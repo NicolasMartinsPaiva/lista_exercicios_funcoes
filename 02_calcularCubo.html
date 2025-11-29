@@ -6,11 +6,20 @@
     */
 
     //ENTRADA
+    let num = Number(prompt("Insira um número inteiro: "));
+    while (!Number.isInteger) {
+        num = Number(prompt("Insira um número inteiro: "));
+    }
 
+    let elevado = 0;
 
     //PROCESSAMENTO
-
+    function cubo (num) {
+        elevado = num**3
+    }
 
     //SAÍDA
+    cubo(num)
+    alert(`Seu número elevado ao cubo é: ${elevado}`)
 
 </script>

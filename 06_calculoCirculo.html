@@ -8,11 +8,19 @@
     */
 
     //ENTRADA
-
+    const pi = 3.14;
+    let raio = Number(prompt("Qual o raio do circulo?"));
+    let perimetro = 0;
+    let area = 0;
 
     //PROCESSAMENTO
-
+    function calculadora () {
+        area = pi * raio**2;
+        perimetro = 2 * pi * raio;
+    }
 
     //SAÍDA
+    calculadora ()
+    alert(`Resultados: A área deste circulo é: ${area.toFixed(2)}, o perímetro do seu circulo é: ${perimetro.toFixed(2)}`);
 
 </script>

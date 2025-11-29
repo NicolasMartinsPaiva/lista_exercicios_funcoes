@@ -7,11 +7,22 @@
     */
 
     //ENTRADA
-
+    let vogais = ["a", "e", "i", "o", "u"];
+    let palavra = prompt("Escolha um palavra:").toLowerCase();
+    let separada = palavra.split("");
+    let resultado = []
 
     //PROCESSAMENTO
-
+    function quantVogais () {
+        for (let pos = 0; pos <= palavra.length; pos++) {
+            if (vogais.includes(separada[pos])) {
+                resultado.push(separada[pos]);
+            }
+        }
+    }
 
     //SAÍDA
+    quantVogais ()
+    alert(`A quantidade de vogais da palavra "${palavra}" é ${resultado.length}`);
 
 </script>

@@ -7,11 +7,17 @@
     */
 
     //ENTRADA
-
+    let nome = prompt("Qual é o seu nome?");
+    while (!isNaN(nome)) {
+        nome = prompt("Insira um nome, não um número: ");
+    }
 
     //PROCESSAMENTO
-
+    function oi () {
+        return(`Bom dia, ${nome}`)
+    }
 
     //SAÍDA
+    alert(oi(nome));
     
 </script>
